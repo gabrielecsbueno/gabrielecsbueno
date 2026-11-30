@@ -60,9 +60,7 @@
 <p>Reimplementación en C de funciones esenciales de la biblioteca estándar (<code>libc</code>), además de funciones utilitarias adicionales.</p>
 </td>
 </tr>
-</table>
 
-<table width="100%">
 <tr>
 <td width="50%" valign="top" align="left">
 <h4><a href="https://github.com/gabrielecsbueno/Printf">Printf</a></h4>
@@ -79,9 +77,7 @@
 <p>Función en C que lee y devuelve una línea por vez a partir de un <code>file descriptor</code>.</p>
 </td>
 </tr>
-</table>
 
-<table width="100%">
 <tr>
 <td width="50%" valign="top" align="left">
 <h4><a href="https://github.com/gabrielecsbueno/Push_swap">Push_Swap</a></h4>
@@ -99,9 +95,7 @@
 <p>Simulación del uso compartido de recursos sin deadlocks, trabajando con hilos y mutexes.</p>
 </td>
 </tr>
-</table>
 
-<table width="100%">
 <tr>
 <td width="50%" valign="top" align="left">
 <h4><a href="https://github.com/gabrielecsbueno/fundamentos-02-python">Fundamentos 02 · Python</a></h4>
@@ -119,9 +113,7 @@
 <p>Generador y visualizador de laberintos en Python que construye proceduralmente un laberinto válido, lo codifica en hexadecimal y lo renderiza en la terminal.</p>
 </td>
 </tr>
-</table>
 
-<table width="100%">
 <tr>
 <td width="50%" valign="top" align="left">
 <h4><a href="https://github.com/gabrielecsbueno/Fly-in">Fly_in</a></h4>

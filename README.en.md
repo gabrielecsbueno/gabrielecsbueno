@@ -60,9 +60,7 @@
 <p>A C reimplementation of essential standard library (<code>libc</code>) functions, plus additional utility functions.</p>
 </td>
 </tr>
-</table>
 
-<table width="100%">
 <tr>
 <td width="50%" valign="top" align="left">
 <h4><a href="https://github.com/gabrielecsbueno/Printf">Printf</a></h4>
@@ -79,9 +77,7 @@
 <p>A C function that reads and returns one line at a time from a <code>file descriptor</code>.</p>
 </td>
 </tr>
-</table>
 
-<table width="100%">
 <tr>
 <td width="50%" valign="top" align="left">
 <h4><a href="https://github.com/gabrielecsbueno/Push_swap">Push_Swap</a></h4>
@@ -99,9 +95,7 @@
 <p>A simulation of deadlock-free resource sharing, working with threads and mutexes.</p>
 </td>
 </tr>
-</table>
 
-<table width="100%">
 <tr>
 <td width="50%" valign="top" align="left">
 <h4><a href="https://github.com/gabrielecsbueno/fundamentos-02-python">Fundamentos 02 · Python</a></h4>
@@ -119,9 +113,7 @@
 <p>A Python maze generator and viewer that procedurally builds a valid maze, encodes it in hexadecimal and renders it in the terminal.</p>
 </td>
 </tr>
-</table>
 
-<table width="100%">
 <tr>
 <td width="50%" valign="top" align="left">
 <h4><a href="https://github.com/gabrielecsbueno/Fly-in">Fly_in</a></h4>
