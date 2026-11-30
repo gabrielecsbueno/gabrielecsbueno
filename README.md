@@ -1,62 +1,151 @@
-<h1>Oi <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">sou Gabi</h1>
-<img align="right" width="300px" alt="Unicorn" src="https://media.giphy.com/media/3ohs4BSacFKI7A717y/giphy.gif">
-<br>
-<p>💼 Desenvolvedora de Software</p>
-<p>💻 Estudante da 42 Barcelona.</p>
-<p>🦄 Sou de São Paulo, Brasil</p>
-<p>👨‍💻 Moro atualmente em Barcelona, Espanha</p>
-<br>
-<h3>Contato</h3>
+<div align="center">
+
+<h1>Oi <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" alt="mão acenando" width="30" /> sou Gabriele</h1>
+
+**Português** · [English](README.en.md) · [Español](README.es.md)
+
+</div>
+
+---
+
+<p>👩‍💻 Desenvolvedora de Software e Designer de UI/UX</p>
+<p>👩‍🎓 Estudante da 42 Barcelona</p>
+<p>🏘️ Sou de São Paulo, Brasil</p>
+<p>🏖️ Moro atualmente em Barcelona, Espanha</p>
+
+---
+
+## 🚀 Ferramentas & Tecnologias
+
+<!-- devicon: todos com viewBox 128x128, por isso 42x42 nao distorce nenhum -->
+<p>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="42" height="42" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="42" height="42" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="Bash" width="42" height="42" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="42" height="42" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="42" height="42" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="42" height="42" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="42" height="42" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="42" height="42" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vim/vim-original.svg" alt="Vim" width="42" height="42" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" width="42" height="42" />
+<!-- PostgreSQL: https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg -->
+<!-- Docker: https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg -->
+</p>
+
+---
+
+## 📂 Projetos
+
+### Projetos acadêmicos
+
+<!-- Uma tabela por par de projetos: numa tabela unica de varias linhas, o CSS do
+     GitHub pinta as linhas pares com fundo cinza e a grade vira tabela de dados. -->
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<h4><a href="https://github.com/gabrielecsbueno/fundamentos-01-c-shell">Fundamentos 01 · C + Shell</a></h4>
+<p>
+<img src="https://img.shields.io/badge/C-1a1b27?style=for-the-badge&logo=c&logoColor=62749D" alt="C" />
+<img src="https://img.shields.io/badge/bash-1a1b27?style=for-the-badge&logo=gnubash&logoColor=62749D" alt="Bash" />
+</p>
+<p>Série de exercícios que consolida os conceitos fundamentais, desde <code>shell scripting</code> até o básico de <code>C</code>, ponteiros para funções e leitura de arquivos.</p>
+</td>
+<td width="50%" valign="top" align="left">
+<h4><a href="https://github.com/gabrielecsbueno/Libft">Libft</a></h4>
+<p>
+<img src="https://img.shields.io/badge/C-1a1b27?style=for-the-badge&logo=c&logoColor=62749D" alt="C" />
+</p>
+<p>Reimplementação em C de funções essenciais da biblioteca padrão (<code>libc</code>), além de funções utilitárias adicionais.</p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<h4><a href="https://github.com/gabrielecsbueno/Printf">Printf</a></h4>
+<p>
+<img src="https://img.shields.io/badge/C-1a1b27?style=for-the-badge&logo=c&logoColor=62749D" alt="C" />
+</p>
+<p>Uma reimplementação da função <code>printf</code> da biblioteca padrão C.</p>
+</td>
+<td width="50%" valign="top" align="left">
+<h4><a href="https://github.com/gabrielecsbueno/Get_next_line">Get_Next_Line</a></h4>
+<p>
+<img src="https://img.shields.io/badge/C-1a1b27?style=for-the-badge&logo=c&logoColor=62749D" alt="C" />
+</p>
+<p>Função em C que lê e retorna uma linha por vez a partir de um <code>file descriptor</code>.</p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<h4><a href="https://github.com/gabrielecsbueno/Push_swap">Push_Swap</a></h4>
+<p>
+<img src="https://img.shields.io/badge/C-1a1b27?style=for-the-badge&logo=c&logoColor=62749D" alt="C" />
+</p>
+<p>Projeto de algoritmo de ordenação: ordenar uma pilha de números inteiros usando apenas um conjunto restrito de operações, com o menor número de movimentos possível.</p>
+</td>
+<td width="50%" valign="top" align="left">
+<h4><a href="https://github.com/gabrielecsbueno/Codexion">Codexion</a></h4>
+<p>
+<img src="https://img.shields.io/badge/C-1a1b27?style=for-the-badge&logo=c&logoColor=62749D" alt="C" />
+<img src="https://img.shields.io/badge/linux-1a1b27?style=for-the-badge&logo=linux&logoColor=62749D" alt="Linux" />
+</p>
+<p>Simulação do compartilhamento de recursos sem deadlocks, trabalhando com threads e mutexes.</p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<h4><a href="https://github.com/gabrielecsbueno/fundamentos-02-python">Fundamentos 02 · Python</a></h4>
+<p>
+<img src="https://img.shields.io/badge/python-1a1b27?style=for-the-badge&logo=python&logoColor=62749D" alt="Python" />
+</p>
+<p>Série de módulos progressivos que cobrem desde os fundamentos da linguagem até tópicos avançados como programação funcional e validação de dados.</p>
+</td>
+<td width="50%" valign="top" align="left">
+<h4><a href="https://github.com/gabrielecsbueno/A-Maze-ing">A_maze_ing</a></h4>
+<p>
+<img src="https://img.shields.io/badge/python-1a1b27?style=for-the-badge&logo=python&logoColor=62749D" alt="Python" />
+<img src="https://img.shields.io/badge/bash-1a1b27?style=for-the-badge&logo=gnubash&logoColor=62749D" alt="Bash" />
+</p>
+<p>Gerador e visualizador de labirintos em Python que constrói proceduralmente um labirinto válido, codifica-o em hexadecimal e o renderiza no terminal.</p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<h4><a href="https://github.com/gabrielecsbueno/Fly-in">Fly_in</a></h4>
+<p>
+<img src="https://img.shields.io/badge/python-1a1b27?style=for-the-badge&logo=python&logoColor=62749D" alt="Python" />
+</p>
+<p>Sistema que roteia, de forma eficiente, uma frota de drones a partir de uma base central até um local de destino.</p>
+</td>
+<td width="50%" valign="top" align="left">
+<h4><a href="https://github.com/gabrielecsbueno/Call_Me_Maybe">Call Me Maybe</a></h4>
+<p>
+<img src="https://img.shields.io/badge/python-1a1b27?style=for-the-badge&logo=python&logoColor=62749D" alt="Python" />
+<img src="https://img.shields.io/badge/hugging%20face-1a1b27?style=for-the-badge&logo=huggingface&logoColor=62749D" alt="Hugging Face" />
+</p>
+<p>Implementação de function calling guiada por LLM com decodificação restrita, garantindo JSON 100% válido por construção.</p>
+</td>
+</tr>
+</table>
+
+<!--- ### Projetos pessoais --->
+
+---
+
 <p align="left">
-  <a href="#" title="Gmail">
-  <img src="https://img.shields.io/badge/-Gmail-FF0000?style=flat-square&labelColor=FF0000&logo=gmail&logoColor=white&link=LINK-DO-SEU-GMAIL" alt="Gmail"/></a>
-  <a href="#" title="LinkedIn">
-  <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=flat-square&logo=Linkedin&logoColor=white&link=LINK-DO-SEU-LINKEDIN" alt="LinkedIn"/></a>
-  <a href="#" title="WhatsApp">
-  <img src="https://img.shields.io/badge/-WhatsApp-25d366?style=flat-square&labelColor=25d366&logo=whatsapp&logoColor=white&link=API-DO-SEU-WHATSAPP" alt="WhatsApp"/></a>
-  <a href="#" title="Facebook">
-  <img src="https://img.shields.io/badge/-Facebook-3b5998?style=flat-square&labelColor=3b5998&logo=facebook&logoColor=white&link=LINK-DO-SEU-FACEBOOK" alt="Facebook"/></a>
-  <a href="#" title="Instagram">
-  <img src="https://img.shields.io/badge/-Instagram-DF0174?style=flat-square&labelColor=DF0174&logo=instagram&logoColor=white&link=LINK-DO-SEU-INSTAGRAM" alt="Instagram"/></a>
+<img src="https://github-readme-stats.vercel.app/api?username=gabrielecsbueno&include_all_commits=true&show_icons=true&theme=radical" alt="Estatísticas do GitHub de Gabriele" height="150" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielecsbueno&layout=compact&theme=radical" alt="Linguagens mais usadas" height="150" />
 </p>
-
----
-
-<h3 align="center">Used Technologies</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="42" height="42" />
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="42" height="42" />
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="42" height="42" />
-</p>
-<h3 align="center">Used IDE's</h3>
-<p align="center">
-  <img src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg" alt="VsCode" width="42" height="42" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/vim/vim-plain.svg" alt="Intellij" width="42" height="42" />
-</p>
-<br>
-
-<!--
-<h1>Projetos</h1>
-
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
-<br><br><br><br><br><br><br><br><br><br><br><br>
--->
-
----
-
-<footer align="center">
-    <p align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=gabrielecsbueno&amp;include_all_commits=true&amp;show_icons=true&amp;theme=radical" height="250">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielecsbueno&amp;layout=compact&amp;hide=css&amp;theme=radical" alt="Intellij" height="250">
-    </p>
-</footer>
-
----
-
-<img align="left" src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> 
-<img align="right" src="https://media.giphy.com/media/7j2hfyeVcDtf2/giphy.gif" width="50">
