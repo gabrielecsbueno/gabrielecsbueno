@@ -60,9 +60,7 @@
 <p>Reimplementação em C de funções essenciais da biblioteca padrão (<code>libc</code>), além de funções utilitárias adicionais.</p>
 </td>
 </tr>
-</table>
 
-<table width="100%">
 <tr>
 <td width="50%" valign="top" align="left">
 <h4><a href="https://github.com/gabrielecsbueno/Printf">Printf</a></h4>
@@ -79,9 +77,7 @@
 <p>Função em C que lê e retorna uma linha por vez a partir de um <code>file descriptor</code>.</p>
 </td>
 </tr>
-</table>
 
-<table width="100%">
 <tr>
 <td width="50%" valign="top" align="left">
 <h4><a href="https://github.com/gabrielecsbueno/Push_swap">Push_Swap</a></h4>
@@ -99,9 +95,7 @@
 <p>Simulação do compartilhamento de recursos sem deadlocks, trabalhando com threads e mutexes.</p>
 </td>
 </tr>
-</table>
 
-<table width="100%">
 <tr>
 <td width="50%" valign="top" align="left">
 <h4><a href="https://github.com/gabrielecsbueno/fundamentos-02-python">Fundamentos 02 · Python</a></h4>
@@ -119,9 +113,7 @@
 <p>Gerador e visualizador de labirintos em Python que constrói proceduralmente um labirinto válido, codifica-o em hexadecimal e o renderiza no terminal.</p>
 </td>
 </tr>
-</table>
 
-<table width="100%">
 <tr>
 <td width="50%" valign="top" align="left">
 <h4><a href="https://github.com/gabrielecsbueno/Fly-in">Fly_in</a></h4>
